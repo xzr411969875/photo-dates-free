@@ -1,0 +1,35 @@
+<body>
+<header>
+ <div class="word"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="42" height="42" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#344880"/><path d="M10 13h28v24H10z" fill="#e6ebff"/><path d="M10 31l8-10 8 9 5-5 7 6v6H10z" fill="#89a4e7"/><circle cx="31" cy="19" r="5" fill="#efb052"/><path d="M17 9v7m14-7v7" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><div><b>Photo Dates</b><span>VID2PROMPT</span></div><small id="badge"></small></div>
+ <nav><button id="help" data-t="help"></button><button id="lang">中文</button><button id="pick" class="solid"><span aria-hidden="true">＋</span><span data-t="folder"></span></button></nav>
+</header>
+<input hidden type="file" id="files" multiple webkitdirectory>
+<input hidden type="file" id="pairs" multiple>
+<main>
+ <section class="intro"><div><h1 data-t="main"></h1><p data-t="intro"></p></div><span class="private"><i></i><span data-t="locked"></span></span></section>
+ <div id="ribbon"><strong id="library"></strong><span id="meta"></span>
+ <div class="linkbar"><button class="link" id="choose" data-t="choose"></button><button class="link" id="example" data-t="sample"></button><button class="link" id="forget" data-t="clear"></button></div></div>
+ <section id="stats" aria-label="Items" role="group"></section>
+ <section class="desk">
+  <div class="results">
+   <div class="search"><label for="query" id="scope"></label><div><input type="search" id="query"><button id="audit" class="soft" data-t="audit"></button></div></div>
+   <div class="heading"><span data-t="name"></span><span data-t="plan"></span><span data-t="capture"></span></div>
+   <div id="rows"></div>
+   <div class="pager"><span id="interval"></span><span><button id="previous">←</button><button id="next">→</button></span></div>
+  </div>
+  <aside>
+   <div class="aside-title"><span data-t="inspector"></span><small id="status"></small></div>
+   <h2 id="selectedName"></h2><p id="why"></p>
+   <dl><dt data-t="sidecar"></dt><dd id="jsonName"></dd><dt data-t="current"></dt><dd id="current"></dd><dt data-t="newtime"></dt><dd id="date"></dd></dl>
+   <label class="tz" for="zone" data-t="timezone"></label><select id="zone"></select><p class="muted" data-t="zoneHelp"></p>
+   <button id="one" class="soft"></button>
+  </aside>
+  <div class="batch">%%CONTROLS%%</div>
+ </section>
+ <section class="note"><strong data-t="safety"></strong><span data-t="safeInfo"></span></section>
+ <div id="feedback" role="status" aria-live="polite"></div>
+</main>
+<footer><span>Photo Dates 1.0.0</span><button id="limits" data-t="limits"></button><button id="privacy" data-t="privacy"></button></footer>
+<dialog id="modal"><form method="dialog" id="prompt"><h2 id="msgTitle"></h2><div id="msg"></div><div class="actions"><button id="no" value="cancel"></button><button id="yes" value="accept" class="solid"></button></div></form></dialog>
+<dialog id="progress"><div id="phase"></div><progress max="100" value="1"></progress><span id="amount"></span><button id="cancel" data-t="cancel"></button></dialog>
+</body>
